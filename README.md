@@ -65,6 +65,68 @@ The planned electronics consist of a NodeMCU-38 ESP32,QTR-8A sensor array,TB6612
 
 The circuit diagram and power design still require verification against the actual components and firmware before physical construction.A verified wiring diagram will be added in a later revision
 
+## Circuit Design
+
+The circuit uses an ESP32 as the main microcontroller,QTR-8A IR sensor array for line detection,and TB6612FNG motor driver to control two N20 geared DC motors.
+
+The ESP32 processes the analog readings from the sensor array and uses a PID control algorithm to adjust the speed and direction of both motors.
+
+### QTR-8A to ESP32 Connections
+
+| QTR-8A Pin | ESP32 Pin |
+| --- | --- |
+| OUT 1 | GPIO 32 |
+| OUT 2 | GPIO 33 |
+| OUT 3 | GPIO 34 |
+| OUT 4 | GPIO 35 |
+| OUT 5 | GPIO 36 |
+| OUT 6 | GPIO 39 (VN) |
+| OUT 7 | GPIO 25 |
+| OUT 8 | GPIO 26 |
+| GND | GND |
+| VCC | Compatible regulated supply |
+
+### TB6612FNG to ESP32 Connections
+
+| TB6612FNG Pin | ESP32 Pin | Function |
+| --- | --- | --- |
+| PWMA | GPIO 14 | Left motor speed |
+| AIN1 | GPIO 27 | Left motor direction |
+| AIN2 | GPIO 13 | Left motor direction |
+| PWMB | GPIO 4 | Right motor speed |
+| BIN1 | GPIO 18 | Right motor direction |
+| BIN2 | GPIO 19 | Right motor direction |
+| STBY | GPIO 23 | Standby control |
+| VCC | 3.3V | Logic power |
+| GND | GND | Common ground |
+| VM | Motor power supply | Motor power |
+
+### Motor Connections
+
+| TB6612FNG Pin | Connection |
+| --- | --- |
+| AO1 | Left motor terminal 1 |
+| AO2 | Left motor terminal 2 |
+| BO1 | Right motor terminal 1 |
+| BO2 | Right motor terminal 2 |
+
+### Power Supply
+
+The robot will be powered by a rechargeable battery.All components will share a common ground.The final power distribution and voltage regulation will be determined after verifying the battery and motor voltage ratings.
+
+### Circuit Diagram
+
+<img width="1316" height="611" alt="Screenshot 2026-12-01 at 10 00 05 AM" src="https://github.com/user-attachments/assets/bb75160b-bcda-4422-84fa-7d89f5e409bb" />
+
+### Design Status
+
+- GPIO mapping completed
+- Firmware written
+- Circuit design in progress
+- Power supply verification pending
+- Physical testing pending
+
+
 ## Repository Structure
 
 | File or folder | Description |
