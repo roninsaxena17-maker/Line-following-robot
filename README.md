@@ -34,7 +34,7 @@ All custom mechanical parts were designed using Autodesk Fusion 360. PLA is the 
 
 ### Main Chassis
 
-I chose a T-shaped chassis to keep the robot compact and reduce unnecessary material and weight, with the aim of improving movement. The design includes mounting locations for the electronics and motors, a front section for the sensor array and a central cutout. These design goals have not yet been validated through physical testing.
+I chose a T-shaped chassis to keep the robot compact and reduce unnecessary material and weight,with the aim of improving movement.The design includes mounting locations for the electronics and motors,a front section for the sensor array and a central cutout. These design goals have not yet been validated through physical testing.
 
 <img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 13 PM" src="https://github.com/user-attachments/assets/bd9c6403-cce6-4d5a-9aca-3c5ed7394839" />
 
@@ -43,7 +43,7 @@ I chose a T-shaped chassis to keep the robot compact and reduce unnecessary mate
 
 ### Motor Mounting Brackets
 
-I designed custom brackets to hold the N20 geared motors on either side of the chassis. The bracket design includes two mounting holes for securing it to the chassis.
+I designed custom brackets to hold the N20 geared motors on either side of the chassis.The bracket design includes two mounting holes for securing it to the chassis
 
 <img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 02 PM" src="https://github.com/user-attachments/assets/2cb3cd89-644d-46f0-8179-74d754be5e35" />
 
@@ -52,7 +52,7 @@ I designed custom brackets to hold the N20 geared motors on either side of the c
 
 ### Current Assembly
 
-The CAD assembly shows the intended placement of the battery holder, controller, motor driver, sensor array and two motors. The wheels are not yet shown in the current model.
+The CAD assembly shows the intended placement of the battery holder,controller,motordriver,sensor array and two motors.The wheels are not yet shown in the current model.
 
 <img width="1470" height="956" alt="Screenshot 2026-11-09 at 9 54 35 PM" src="https://github.com/user-attachments/assets/ff44e870-f43c-48e8-8fad-42f92ea21a33" />
 
@@ -61,9 +61,9 @@ The CAD assembly shows the intended placement of the battery holder, controller,
 
 ## Electronics and Firmware
 
-The planned electronics consist of a NodeMCU-38 ESP32, QTR-8A sensor array, TB6612FNG motor driver and two N20 12GA geared motors. The Arduino firmware is available in [CODE.ino](./CODE.ino). It has been written but has not been tested on hardware.
+The planned electronics consist of a NodeMCU-38 ESP32,QTR-8A sensor array,TB6612FNG motor driver and two N20 12GA geared motors.The Arduino firmware is available in [CODE.ino](./CODE.ino).It has been written but has not been tested on hardware.
 
-The circuit diagram and power design still require verification against the actual components and firmware before physical construction. A verified wiring diagram will be added in a later revision.
+The circuit diagram and power design still require verification against the actual components and firmware before physical construction.A verified wiring diagram will be added in a later revision
 
 ## Repository Structure
 
@@ -78,21 +78,21 @@ The circuit diagram and power design still require verification against the actu
 
 ## Current Limitations and Future Work
 
-- Finalize wheel placement and any required supporting components.
-- Review the electrical design with an experienced electronics mentor.
-- Manufacture the custom parts and assemble the robot.
-- Validate sensor readings, calibrate the sensors and tune the steering controller.
-- Improve line-loss handling: the current firmware returns the centre position when the sensor signal is below its threshold.
-- Document assembly, firmware upload and physical testing once completed.
+- Finalize wheel placement and any required supporting components
+- review the electrical design with an experienced electronics mentor
+- manufacture the custom parts and assemble the robot
+- validate sensor readings, calibrate the sensors and tune the steering controller
+- Improve line-loss handling: the current firmware returns the centre position when the sensor signal is below its threshold
+- Document assembly, firmware upload and physical testing once completed
 
 ## Credits
 
-- [GrabCAD](https://grabcad.com/) — reference component CAD models used in the assembly. Individual model links and creator credits will be added when available.
-- Autodesk Fusion 360 — mechanical CAD design software.
+- [GrabCAD](https://grabcad.com/) — reference component CAD models used in the assembly
+- Autodesk Fusion 360 — CAD design software.
 
 ## Bill of Materials (BOM)
 
-The following is the preliminary BOM from my component list. Prices are recorded estimates in USD, not verified current prices.
+The following is the preliminary BOM from my component list
 
 | Component | Quantity | Listed cost (USD) | Reference |
 | --- | ---: | ---: | --- |
@@ -104,4 +104,3 @@ The following is the preliminary BOM from my component list. Prices are recorded
 | Jumper wires | Listed set | $1.57 | [Component listing](https://amzn.in/d/0he5ZxW2) |
 | **Total listed cost** | | **$20.42** | |
 
-The motor price covers both motors. The battery configuration and quantities still require confirmation. Wheels, PLA, fasteners and any additional power or supporting components are not included in this estimate, so the final build cost may be higher.
