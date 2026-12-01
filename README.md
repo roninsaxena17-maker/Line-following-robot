@@ -116,7 +116,7 @@ The following is the preliminary BOM from my component list. Prices are recorded
 | QTR-8A 8-channel IR sensor array | 1 | $2.12 | [Component listing](https://amzn.in/d/0dFFWu9L) |
 | TB6612FNG motor driver | 1 | $3.13 | [Component listing](https://amzn.in/d/01rnGW7D) |
 | N20 12GA geared DC motors | 2 | $4.79 | [Component listing](https://amzn.in/d/0d3ukZ7F) |
-| Battery holder and rechargeable battery | Listed set | $3.17 | — |
+| Battery holder and rechargeable battery | Listed set | $3.17 | [Component listing](https://amzn.in/d/0dfyDj6b) |
 | Jumper wires | Listed set | $1.57 | [Component listing](https://amzn.in/d/0he5ZxW2) |
 | **Total listed cost** | | **$20.42** | |
 
