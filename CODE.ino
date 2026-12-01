@@ -114,7 +114,7 @@ int readLine() {
     int rawValue = analogRead(sensorPins[i]);
 
     // QTR-8A usually gives lower readings on black
-    int value = 4095 - rawValue;
+    int value = rawValue;
 
     sensorValues[i] = value;
 
