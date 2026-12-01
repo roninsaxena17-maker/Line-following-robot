@@ -2,7 +2,8 @@
 
 An autonomous robot designed to follow a black line on a white surface without manual control.It uses an ESP32,QTR-8A eight-channel IR sensor array,TB6612FNG motor driver and two N20 geared DC motors.The custom chassis and motor mounting brackets were designed in autodesk fusion 360.
 
-![Current CAD assembly](images/assembly-angle.png)
+<img width="649" height="661" alt="Screenshot 2026-11-09 at 10 30 42 PM" src="https://github.com/user-attachments/assets/1c01f55c-54cc-4a4f-9d7c-d9153b8642bc" />
+
 
 **Project status:** CAD design completed,firmware written but not tested,physical assembly and testing are pending.
 
@@ -35,8 +36,8 @@ All custom mechanical parts were designed using Autodesk Fusion 360. PLA is the 
 
 I chose a T-shaped chassis to keep the robot compact and reduce unnecessary material and weight, with the aim of improving movement. The design includes mounting locations for the electronics and motors, a front section for the sensor array and a central cutout. These design goals have not yet been validated through physical testing.
 
-![T-shaped chassis](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 13 PM" src="https://github.com/user-attachments/assets/bd9c6403-cce6-4d5a-9aca-3c5ed7394839" />
-)
+<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 13 PM" src="https://github.com/user-attachments/assets/bd9c6403-cce6-4d5a-9aca-3c5ed7394839" />
+
 
 [Chassis CAD files](./Chassis)
 
@@ -44,8 +45,8 @@ I chose a T-shaped chassis to keep the robot compact and reduce unnecessary mate
 
 I designed custom brackets to hold the N20 geared motors on either side of the chassis. The bracket design includes two mounting holes for securing it to the chassis.
 
-![Motor mounting bracket](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 02 PM" src="https://github.com/user-attachments/assets/2cb3cd89-644d-46f0-8179-74d754be5e35" />
-)
+<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 02 PM" src="https://github.com/user-attachments/assets/2cb3cd89-644d-46f0-8179-74d754be5e35" />
+
 
 [Bracket CAD files](./Bracket)
 
@@ -53,8 +54,8 @@ I designed custom brackets to hold the N20 geared motors on either side of the c
 
 The CAD assembly shows the intended placement of the battery holder, controller, motor driver, sensor array and two motors. The wheels are not yet shown in the current model.
 
-![Top view of the current assembly](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 9 54 35 PM" src="https://github.com/user-attachments/assets/ff44e870-f43c-48e8-8fad-42f92ea21a33" />
-)
+<img width="1470" height="956" alt="Screenshot 2026-11-09 at 9 54 35 PM" src="https://github.com/user-attachments/assets/ff44e870-f43c-48e8-8fad-42f92ea21a33" />
+
 
 [Assembly CAD files](./Assembly)
 
