@@ -1,16 +1,16 @@
 # Line Following Robot
 
-An autonomous robot designed to follow a black line on a white surface without manual control. It uses an ESP32, a QTR-8A eight-channel IR sensor array, a TB6612FNG motor driver and two N20 geared DC motors. The custom chassis and motor mounting brackets were designed in Autodesk Fusion 360.
+An autonomous robot designed to follow a black line on a white surface without manual control.It uses an ESP32,QTR-8A eight-channel IR sensor array,TB6612FNG motor driver and two N20 geared DC motors.The custom chassis and motor mounting brackets were designed in autodesk fusion 360.
 
 ![Current CAD assembly](images/assembly-angle.png)
 
-**Project status:** CAD design completed; firmware written but not tested. Physical assembly and testing are pending.
+**Project status:** CAD design completed,firmware written but not tested,physical assembly and testing are pending.
 
 ## Why I Made This Project
 
-I wanted to start building robots, especially autonomous ones, but I do not have much experience with robotics yet. I thought a line-following robot would be a good project to start with because it would help me understand how sensors, microcontrollers and motors work together to make a robot move on its own.
+I want to start building robots especially autonomous ones but I do not have much experience with robotics yet so I thought a line-following robot would be a good project to start with because it would help me understand how sensors,microcontrollers and motors work together to make a robot move on its own
 
-I also wanted to gain hands-on experience with electronics, programming and mechanical design. My goal is to build a working robot and use what I learn from this project to make more advanced robots in the future.
+I also want to gain hands on experience with electronics,programming and mechanical design.My goal is to build a working robot and use what I learn from this project to make more advanced robots in the future
 
 ## Planned Features
 
@@ -18,27 +18,14 @@ I also wanted to gain hands-on experience with electronics, programming and mech
 - Eight-channel analog IR sensing
 - PID-based steering with adjustable gains
 - Independent speed and direction control of both motors
-- Custom lightweight, compact chassis and motor brackets
+- Custom lightweight,compact chassis and motor brackets
 - Serial debugging for sensor position, steering error and motor speeds
 
 ## How It Works
 
-The QTR-8A sensor array is intended to detect the difference in reflectivity between the black line and the white background. The ESP32 firmware reads all eight analog channels and estimates the line position using a weighted average. A PID-style controller calculates a steering correction from the difference between the estimated position and the centre position. The motor driver is intended to adjust the two motor speeds independently so that the robot follows the line.
+The QTR-8A sensor array is intended to detect the difference in reflectivity between the black line and the white background.The ESP32 firmware reads all eight analog channels and estimates the line position using a weighted average.A PID style controller calculates a steering correction from the difference between the estimated position and the centre position.The motor driver is intended to adjust the two motor speeds independently so that the robot follows the line.
 
-The current firmware uses proportional and derivative gains, with the integral gain set to zero. Sensor response, steering behaviour and control parameters still need to be validated on the physical robot.
-
-```mermaid
-flowchart TD
-    A[Initialize controller] --> B[Read eight sensor channels]
-    B --> C[Estimate line position]
-    C --> D[Calculate steering error]
-    D --> E[Calculate PID correction]
-    E --> F[Calculate and limit motor speeds]
-    F --> G[Update motors and serial output]
-    G --> B
-```
-
-*Flowchart summarizing the current firmware logic; not a tested performance claim.*
+The current firmware uses proportional and derivative gains, with the integral gain set to zero.Sensor response,steering behaviour and control parameters still need to be validated on the physical robot.
 
 ## CAD Design
 
@@ -48,7 +35,8 @@ All custom mechanical parts were designed using Autodesk Fusion 360. PLA is the 
 
 I chose a T-shaped chassis to keep the robot compact and reduce unnecessary material and weight, with the aim of improving movement. The design includes mounting locations for the electronics and motors, a front section for the sensor array and a central cutout. These design goals have not yet been validated through physical testing.
 
-![T-shaped chassis](images/chassis.png)
+![T-shaped chassis](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 13 PM" src="https://github.com/user-attachments/assets/bd9c6403-cce6-4d5a-9aca-3c5ed7394839" />
+)
 
 [Chassis CAD files](./Chassis)
 
@@ -56,14 +44,8 @@ I chose a T-shaped chassis to keep the robot compact and reduce unnecessary mate
 
 I designed custom brackets to hold the N20 geared motors on either side of the chassis. The bracket design includes two mounting holes for securing it to the chassis.
 
-![Motor mounting bracket](images/motor-bracket.png)
-
-<details>
-<summary>Earlier bracket design</summary>
-
-![Earlier bracket design](images/bracket-initial.png)
-
-</details>
+![Motor mounting bracket](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 10 11 02 PM" src="https://github.com/user-attachments/assets/2cb3cd89-644d-46f0-8179-74d754be5e35" />
+)
 
 [Bracket CAD files](./Bracket)
 
@@ -71,7 +53,8 @@ I designed custom brackets to hold the N20 geared motors on either side of the c
 
 The CAD assembly shows the intended placement of the battery holder, controller, motor driver, sensor array and two motors. The wheels are not yet shown in the current model.
 
-![Top view of the current assembly](images/assembly-top.png)
+![Top view of the current assembly](<img width="1470" height="956" alt="Screenshot 2026-11-09 at 9 54 35 PM" src="https://github.com/user-attachments/assets/ff44e870-f43c-48e8-8fad-42f92ea21a33" />
+)
 
 [Assembly CAD files](./Assembly)
 
